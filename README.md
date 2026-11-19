@@ -7,7 +7,7 @@
 Install
 
 ```sh
-npm i conspirafy
+$ npm i conspirafy
 ```
 
 Consume as an ESM module
@@ -24,15 +24,17 @@ console.log(conspirafiedText);
 Or on the command line
 
 ```sh
-npx conspirafy "Fluoride is mind control"
+$ npx conspirafy "Fluoride is mind control"
 > fLUoriDE IS mInD COntRoL
 ```
 
 Or pipe text in, as long as you don't pass any text as an argument
 
 ```sh
-echo "Birds aren't real" | npx conspirafy
+$ echo "Birds aren't real" | npx conspirafy
 > bIrDs ArEn't REaL
+```
 
-cat ./a-text-file.txt | npx conspirafy > mYmAnifesto.txt
+```sh
+$ cat ./a-text-file.txt | npx conspirafy > mYmAnifesto.txt
 ```
